@@ -1,6 +1,7 @@
 # Laravel Advanced Model
 
 ![Tests](https://github.com/lesichkovm/laravel-advanced-model/actions/workflows/tests.yml/badge.svg)
+[![Packagist](https://img.shields.io/packagist/v/lesichkovm/laravel-advanced-model.svg)](https://packagist.org/packages/lesichkovm/laravel-advanced-model)
 
 An advanced model for Laravel. Has out-of-the-box support for SnakeCase (Laravel's default), as well as for CamelCase field names, and enhanced primary key support - human friendly date based unique IDs, and UUIDs.
 
