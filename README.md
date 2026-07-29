@@ -134,3 +134,12 @@ echo $instance->Id;
 - trash
  
 - untrash
+
+## Testing ##
+
+```sh
+composer install
+composer test
+```
+
+Tests use an in-memory SQLite database via Laravel's Database Capsule. No external database is required.
